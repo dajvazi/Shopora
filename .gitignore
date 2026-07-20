@@ -1,0 +1,24 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets (keep local overrides out of git)
+.env
+.env.local
+config/dbcon.local.php
+
+# Logs & temp
+*.log
+tmp/
+temp/
+
+# Optional: large uploaded media can stay local if needed
+# uploads/*
+# !uploads/.gitkeep
